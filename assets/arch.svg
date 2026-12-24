@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" fill="none">
+<defs><linearGradient id="rim" x2=".78" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#dfc38a"/><stop offset=".25" stop-color="#a17b47"/><stop offset=".5" stop-color="#e4cc8f"/><stop offset=".8" stop-color="#8e6b3b"/><stop offset="1" stop-color="#ddbd7a"/></linearGradient>
+<g id="gem" stroke="#c5ab71" fill="#3c574b"><path d="m0-8 5 8-5 8-5-8z"/><path d="M0-5v10" stroke="#baab73"/></g>
+<g id="pier"><path d="m19 146 15-2v199H19z" fill="#665e47" stroke="#d9c291"/><path d="M23 154v180m5-180v180" stroke="#c2ac7c"/><path d="M12 139h29v8H12zm1 200h27v9H13z" fill="#b39a6c" stroke="#49483c"/><use href="#gem" transform="translate(26 202)"/><use href="#gem" transform="translate(26 292)"/></g></defs>
+<path d="M11 352V153Q14 65 135 46Q197 33 240 7Q282 33 345 46Q466 65 469 153V352h-19V154Q445 83 342 64Q280 53 240 29Q200 53 138 64Q35 83 30 154v198z" fill="#5f604b" stroke="#453f31" stroke-width="3"/>
+<path d="M13 349V154Q15 68 136 48Q200 35 240 10Q281 35 344 48Q464 68 467 154v195M31 349V154Q36 86 138 66Q200 55 240 31Q281 55 342 66Q444 86 449 154v195" stroke="url(#rim)" stroke-width="4"/>
+<path d="M21 145Q29 77 137 56Q200 45 240 20Q280 45 343 56Q451 77 459 145" stroke="#e2c593" stroke-dasharray="2 5" stroke-width="2"/>
+<use href="#pier"/><use href="#pier" transform="translate(480 0) scale(-1 1)"/>
+<path d="m240 0 12 16-12 19-12-19z" stroke="#765d3c" fill="#dfc58e"/><use href="#gem" transform="translate(240 16) scale(1.15)"/>
+<path d="M5 346h470l-4 9H9z" fill="#c6ae7e" stroke="#5f5743"/><path d="M10 355h460v5H10z" fill="#7b694e"/>
+</svg>

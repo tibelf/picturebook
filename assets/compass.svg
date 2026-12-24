@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#b89c60">
+<defs><g id="ray"><path d="m200 29 13 155-13 16-13-16z"/><path d="m200 29 13 155-13 16z" fill="#b89c60" fill-opacity=".43"/></g></defs>
+<circle cx="200" cy="200" r="180"/><circle cx="200" cy="200" r="168"/><circle cx="200" cy="200" r="135"/><circle cx="200" cy="200" r="130" stroke-dasharray="2 4"/>
+<path d="M200 6v388M6 200h388M56 56l288 288M344 56 56 344" opacity=".6"/>
+<g><use href="#ray"/><use href="#ray" transform="rotate(90 200 200)"/><use href="#ray" transform="rotate(180 200 200)"/><use href="#ray" transform="rotate(270 200 200)"/></g>
+<g transform="translate(200 200) scale(.64) translate(-200 -200) rotate(45 200 200)"><use href="#ray"/><use href="#ray" transform="rotate(90 200 200)"/><use href="#ray" transform="rotate(180 200 200)"/><use href="#ray" transform="rotate(270 200 200)"/></g>
+<circle cx="200" cy="200" r="19" fill="#4b5545"/><circle cx="200" cy="200" r="13"/><path d="M24 121q147-42 300 153M72 287q125-169 286-160" stroke-dasharray="4 5"/>
+</svg>
