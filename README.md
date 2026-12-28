@@ -6,7 +6,7 @@
 
 | 位置 | 内容 |
 | --- | --- |
-| [books/the-test/](books/the-test/) | The Test，Pip 与鸟邮差 Wren 的中文单跨页立体绘本 |
+| [books/lantern-valley/](books/lantern-valley/) | The Bell of Lantern Valley，Pip 与鸟邮差 Wren 的英文单跨页立体绘本 |
 | [books/dragon-masters/](books/dragon-masters/) | Dragon Masters，现有英文立体绘本及完整工程 |
 | [books/the-folded/](books/the-folded/) | The Folded，中文交互式折纸立体绘本（熄灭的灯塔与灯笼谷铜铃） |
 | [skills/interactive-popup-book/](skills/interactive-popup-book/SKILL.md) | 跨书复用的设计流程、技术方法与案例档案 |
@@ -21,7 +21,7 @@
 python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-可直接打开《The Test》的 [离线单文件](books/the-test/dist/The-Test.html)，或在静态服务器上阅读 [The Test](http://127.0.0.1:4173/books/the-test/)。
+可直接打开《The Bell of Lantern Valley》的 [离线单文件](books/lantern-valley/dist/The-Bell-of-Lantern-Valley.html)，或在静态服务器上阅读 [The Bell of Lantern Valley](http://127.0.0.1:4173/books/lantern-valley/)。
 
 访问 [书目入口](http://127.0.0.1:4173/)、[Dragon Masters](http://127.0.0.1:4173/books/dragon-masters/#1) 或 [The Folded](http://127.0.0.1:4173/books/the-folded/)。也可以直接打开单文件离线版 `books/dragon-masters/dist/Dragon-Masters.html` 或 `books/the-folded/dist/The-Folded.html`。
 

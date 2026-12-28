@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Bell of Lantern Valley</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0c2134 radial-gradient(ellipse at 48% 43%,#395866 0%,#193748 46%,#0b1c30 80%,#071526);color:#fff1cf;margin:0;font-family:Georgia,'Times New Roman',serif;text-align:center}
+main{position:relative;height:100dvh;overflow:hidden;isolation:isolate;user-select:none;-webkit-user-select:none}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;outline:none}
+#stars{pointer-events:none;z-index:-1}
+h1,footer{pointer-events:none;position:absolute;left:0;width:100%;margin:0;text-shadow:0 2px 10px #081829}
+h1{top:max(3.5%,env(safe-area-inset-top));display:flex;align-items:center;justify-content:center;gap:.55em;font-size:min(5.6vh,5.3vw);font-weight:400;letter-spacing:.008em;line-height:1.12}
+i{font-size:.8em}
+h1:after,h1:before{content:"";height:.26em;width:1.96em;background:linear-gradient(90deg,transparent,#f4c471) 0 50%/85% 1px no-repeat,linear-gradient(#f4c471,#f4c471) 100% 50%/.26em .26em no-repeat;clip-path:polygon(0 0,86% 0,86% 50%,93% 0,100% 50%,93% 100%,86% 50%,86% 100%,0 100%)}
+h1:after{transform:rotate(180deg)}
+footer{bottom:max(3.7%,env(safe-area-inset-bottom));padding:0 4vw;font-size:clamp(16px,min(2.72vh,2.35vw),30px);line-height:1.38;letter-spacing:.006em;text-wrap:balance;text-shadow:0 1px 4px #081829,0 2px 10px #081829}
+p{max-width:40em;margin:auto}
+footer p{animation:appear .29s ease-out}
+@keyframes appear{from{opacity:0;transform:translateY(4px)}}
+#story{display:none}
+.fallback{overflow:auto;user-select:text;padding:5vh 9vw}
+.fallback #story{display:block;font-size:21px;line-height:1.6}
+.fallback h1{position:static;margin-bottom:6vh}
+.fallback p{margin-bottom:1em}
+.fallback footer,.fallback #world{display:none}
+@media(max-aspect-ratio:4/5){h1{top:10%;font-size:10vw;line-height:1.03;padding:0 8%;text-wrap:balance}h1:before,h1:after{display:none}footer{bottom:11%;font-size:clamp(17px,4.65vw,25px);padding:0 7vw}}
+@media (max-aspect-ratio:4/5) and (min-aspect-ratio:3/5){h1{top:4%;font-size:7vw}footer{bottom:5%;font-size:3.7vw}}
+@media(max-height:540px) and (orientation:landscape){footer{bottom:1%;font-size:min(3.6vh,2vw)}h1{top:1.5%}}
+@media(prefers-reduced-motion:reduce){footer p{animation:none}}
+</style>
+<main class="fallback">
+<canvas id="stars"></canvas>
+<canvas id="world" tabindex="0" aria-label="Lantern Valley. Arrow keys turn the book, plus and minus zoom, Home restores the view, Enter rings the bell, 1 and 2 inspect the signs, R rereads, M mutes."></canvas>
+<h1><span>The Bell <i>of</i> Lantern Valley</span></h1>
+<section id="story">
+<small>Reading edition · 3D unavailable</small>
+<p>The lighthouse on the island had gone dark.<br>Pip, a little fox, had to carry a signal to the other side of the island before dusk.</p>
+<p>When he reached Lantern Valley, a great wooden gate blocked his way.<br>Beside the gate lived Wren, the little bird who delivered the mail.</p>
+<p>There was no handle on the gate.<br>Only a brass bell.</p>
+<p>Pip rang the bell, hoping someone would remind him to light the lighthouse at dusk.</p>
+<p>Two signs appeared on the gate.<br>Reminder and Notes.</p>
+</section>
+<footer aria-live="polite"></footer>
+</main>
+<!--book-->
+</html>
