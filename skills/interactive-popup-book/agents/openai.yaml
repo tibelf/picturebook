@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互式立体绘本"
+  short_description: "先梳理每页故事、读者参与、前后变化和翻页期待，再提审动画交互表，确认后制作"
+  default_prompt: "使用 $interactive-popup-book，先结合原文向我提问，再逐页展示叙事四问的设计结论和动画交互表，等我确认后制作。"

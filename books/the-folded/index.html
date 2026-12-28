@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#1f1d2b" />
+    <title>The Folded · 交互式立体绘本</title>
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hud-top">
+      <div class="brand">
+        <img src="assets/favicon.svg" alt="" class="brand-icon" />
+        <div class="brand-text">
+          <h1>The Folded</h1>
+          <small>熄灭的灯塔与灯笼谷铜铃</small>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="btnFold" type="button">翻开绘本</button>
+        <button id="btnReplay" type="button">朗读</button>
+        <button id="btnResetBell" type="button" hidden>重摇铜铃</button>
+        <button id="btnResetView" type="button" title="重置视角 (R)">视角</button>
+        <button id="btnMute" type="button" aria-pressed="false" title="静音开关 (M)">
+          声音：开
+        </button>
+      </div>
+    </header>
+
+    <main id="stage" aria-label="The Folded 3D 交互式立体绘本舞台">
+      <div class="fallback-story">
+        <h2>The Folded</h2>
+        <p>岛上的灯塔熄灭了。小狐狸 Pip 必须在黄昏之前，把信号传递到岛的另一端。</p>
+        <p>他来到灯笼谷，一座关闭的大门挡住去路。门边住着鸟邮差 Wren。门上没有能直接打开它的把手，只有一只黄铜铃。</p>
+        <p>Pip 摇响铜铃，希望有人提醒他在黄昏点亮灯塔。门上出现两块牌子，分别写着 Reminder 和 Notes。</p>
+      </div>
+    </main>
+
+    <footer class="hud-bottom">
+      <div class="caption-card">
+        <div id="hintBadge" class="hint-badge">点击或向右翻开封面</div>
+        <p id="captionText" class="caption-text">
+          《The Folded》—— 点击封面或按空格键翻开这本立体绘本。
+        </p>
+      </div>
+    </footer>
+
+    <script src="viewer.min.js"></script>
+  </body>
+</html>

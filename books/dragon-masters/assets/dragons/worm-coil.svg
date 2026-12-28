@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 157" role="img"><title>worm-coil paper dragon</title>
+<g id="trunk" data-box="14 80 139 77" data-pin="82 135 0">
+<path fill-rule="evenodd" d="M18 117C19 94 47 82 72 83C111 82 149 96 150 117C156 146 119 157 82 154C45 157 10 145 18 117ZM42 117C45 130 119 137 127 118C124 105 93 101 75 102Q51 103 42 117Z" fill="#865128"/>
+<path fill-rule="evenodd" d="M23 117C27 96 48 88 75 87C108 86 141 98 145 117C149 140 116 150 85 149Q34 153 22 132ZM38 116C37 142 132 144 133 118C132 99 91 97 76 98Q52 98 38 116Z" fill="#c0873f"/>
+<path fill-rule="evenodd" d="M34 134.0q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M42 135.6q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M50 134.0q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M58 135.6q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M66 134.0q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M74 135.6q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M82 134.0q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M90 135.6q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M98 134.0q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M106 135.6q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M114 134.0q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+<path fill-rule="evenodd" d="M122 135.6q4 4 7 -1q-2 8 -7 1Z" fill="#edb855"/>
+</g>
+<g id="far-wing" data-box="31 55 45 35" data-pin="77 78 -1">
+<g transform="translate(146 0) scale(-1 1)"><g transform="translate(73 81) scale(1.25)">
+<path fill-rule="evenodd" d="M0 2 Q8 -8 15 -19 Q20 -16 32 -17 Q27 -12 30 -7 Q21 -10 18 -2 Q12 -5 5 5Z" fill="#945d28"/>
+<path fill-rule="evenodd" d="M5 0L15 -16 27 -16 18 -9Z" fill="#edbc67"/>
+<path fill-rule="evenodd" d="M17 -13L26 -9 20 -8 15 -3Z" fill="#d89a43"/></g></g>
+</g>
+<g id="near-wing" data-box="88 54 47 37" data-pin="89 80 1">
+<g transform="translate(90 81) scale(1.3)">
+<path fill-rule="evenodd" d="M0 2 Q8 -8 15 -19 Q20 -16 32 -17 Q27 -12 30 -7 Q21 -10 18 -2 Q12 -5 5 5Z" fill="#945d28"/>
+<path fill-rule="evenodd" d="M5 0L15 -16 27 -16 18 -9Z" fill="#edbc67"/>
+<path fill-rule="evenodd" d="M17 -13L26 -9 20 -8 15 -3Z" fill="#d89a43"/></g>
+</g>
+<g id="neck" data-box="62 41 49 109" data-pin="84 123 2">
+<path fill-rule="evenodd" d="M64 47Q81 40 93 49C88 75 108 101 107 132Q99 153 72 146C60 127 67 105 67 91Q72 63 64 47Z" fill="#865128"/>
+<path fill-rule="evenodd" d="M68 51Q81 47 88 51C85 78 102 103 102 132Q96 145 78 143C65 121 72 101 72 83Z" fill="#f5d99b"/>
+<path fill-rule="evenodd" d="M72 61q10 5 16.0 0q-10 8 -17 2Z" fill="#c0873f"/>
+<path fill-rule="evenodd" d="M72 70q10 5 17.08 0q-10 8 -17 2Z" fill="#c0873f"/>
+<path fill-rule="evenodd" d="M72 79q10 5 18.16 0q-10 8 -17 2Z" fill="#c0873f"/>
+<path fill-rule="evenodd" d="M72 88q10 5 19.24 0q-10 8 -17 2Z" fill="#c0873f"/>
+<path fill-rule="evenodd" d="M72 97q10 5 20.32 0q-10 8 -17 2Z" fill="#c0873f"/>
+<path fill-rule="evenodd" d="M72 106q10 5 21.4 0q-10 8 -17 2Z" fill="#c0873f"/>
+<path fill-rule="evenodd" d="M72 115q10 5 22.48 0q-10 8 -17 2Z" fill="#c0873f"/>
+<path fill-rule="evenodd" d="M72 124q10 5 23.56 0q-10 8 -17 2Z" fill="#c0873f"/>
+<path fill-rule="evenodd" d="M72 133q10 5 24.64 0q-10 8 -17 2Z" fill="#c0873f"/>
+</g>
+<g id="head" data-box="27 1 100 60" data-pin="78 53 4" data-parent="neck">
+<g transform="translate(76 22) scale(1.0)">
+<path fill-rule="evenodd" d="M0 4Q9 -4 15 -19Q18 -6 9 4Q21 0 27 -11Q25 0 16 6Q25 6 31 1Q26 13 10 12Z" fill="#edb855"/></g>
+<path fill-rule="evenodd" d="M43 34L29 19 49 23 38 11 57 20 65 8 75 18 84 6 89 18 113 10 103 26 124 20 112 35 104 49 88 58 70 58 55 49Z" fill="#865128"/>
+<path fill-rule="evenodd" d="M48 30L40 23 57 29 61 20 73 25 84 18 92 25 111 20 103 32 100 44 88 52 70 53 55 43Z" fill="#c0873f"/>
+<path fill-rule="evenodd" d="M57 46Q75 51 98 44L90 53Q76 60 64 52Z" fill="#f5d99b"/>
+<path fill-rule="evenodd" d="M61 45Q75 49 95 43Q85 52 65 48Z" fill="#443a26"/>
+<ellipse cx="72" cy="42" rx="1.4" ry="1" fill="#443a26"/>
+<ellipse cx="81" cy="42" rx="1.4" ry="1" fill="#443a26"/>
+</g>
+<g id="eyes" data-box="55 25 46 19" data-pin="78 34 5" data-parent="head">
+<ellipse cx="63" cy="34" rx="5.4" ry="7" fill="#f5d99b"/>
+<ellipse cx="63" cy="34" rx="3.8" ry="5.6" fill="#6c9940"/>
+<ellipse cx="63" cy="35" rx="1.5" ry="3.9" fill="#443a26"/>
+<ellipse cx="62" cy="32" rx="1.3" ry="1.3" fill="#fff7d9"/>
+<ellipse cx="93" cy="34" rx="5.4" ry="7" fill="#f5d99b"/>
+<ellipse cx="93" cy="34" rx="3.8" ry="5.6" fill="#6c9940"/>
+<ellipse cx="93" cy="35" rx="1.5" ry="3.9" fill="#443a26"/>
+<ellipse cx="92" cy="32" rx="1.3" ry="1.3" fill="#fff7d9"/>
+</g></svg>

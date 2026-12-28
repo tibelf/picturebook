@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 84">
+  <rect width="120" height="84" rx="8" fill="#faf2e2" stroke="#c99c5e" stroke-width="2"/>
+  <path d="M12 64 Q60 44 108 64" fill="none" stroke="#d88d57" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <!-- Dusk sun -->
+  <circle cx="84" cy="30" r="14" fill="#e88a45" opacity="0.9"/>
+  <path d="M62 44 H106" stroke="#8b5a42" stroke-width="2"/>
+  <!-- Lighthouse silhouette + small bell -->
+  <path d="M28 64 L34 26 H44 L50 64 Z" fill="#464b68"/>
+  <rect x="33" y="18" width="12" height="8" rx="1.5" fill="#2c3048"/>
+  <polygon points="31,18 39,10 47,18" fill="#c95b42"/>
+  <!-- Small clock -->
+  <circle cx="84" cy="30" r="7.5" fill="#faf2e2" stroke="#2c3048" stroke-width="1.8"/>
+  <path d="M84 30 V25 M84 30 L88 32" stroke="#2c3048" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

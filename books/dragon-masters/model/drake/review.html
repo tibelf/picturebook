@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drake · 角色原画与 Blender 样稿</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#273a32;font:15px/1.5 system-ui;background:#f4efe6}
+article{width:min(100%,1080px);padding:22px 28px;margin:auto}header,nav,footer{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font: bold 38px/1.1 Georgia;margin:3px 0 10px;letter-spacing:-1.4px}small{font: bold 11px Georgia;letter-spacing:2.5px;color:#926732}
+strong{font-weight:550;font-size:14px}header span,footer{font-size:13px;color:#706559}
+nav{padding:12px 0;border-top:1px solid #cbbfae}nav div{display:flex;gap:4px;flex-wrap:wrap}
+button{color:inherit;font:inherit;background:none;cursor:pointer;border:1px solid transparent;border-radius:5px;padding:5px 14px}
+button:hover{border-color:#baaa92}button[aria-pressed=true]{color:#fff8e5;background:#204639}
+.mode button{border-color:#d3c8b9}main{display:grid;grid-template-columns:1fr 1fr;border:1px solid #d1c6b7;background:#f7f2eb;border-radius:8px;overflow:hidden}
+figure,section{margin:0;position:relative;height:clamp(390px,68vh,730px);overflow:hidden}
+section{border-left:1px solid #d1c6b7;background:radial-gradient(ellipse,#fffcf5,#f1eadf)}
+label{position:absolute;top:10px;left:12px;font-size:13px;color:#645339;pointer-events:none;background:#faf5ebd9;padding:3px 7px;border-radius:3px}
+img,canvas{position:absolute;display:block}canvas{width:100%;height:100%;cursor:grab;touch-action:pan-y}canvas:active{cursor:grabbing}
+footer{margin:10px 0}a{color:#234b3f}#status{position:absolute;inset:46% 0;text-align:center}
+@media(max-width:670px){article{padding:14px 10px}header{gap:0}h1{font-size:31px}nav{gap:6px}button{font-size:14px;padding:5px 9px}figure,section{height:min(58vh,100vw)}label{font-size:11px;left:5px;top:4px}footer{gap:5px}}
+</style>
+<article><header><div><small>DRAGON MASTERS　/　01</small><h1>Drake</h1></div><span>拖动右侧模型旋转，点击角度回到对应视图</span></header>
+<nav><div id="angles"><button>正面</button><button>侧面</button><button>背面</button></div><div class="mode"><button id="closeup">面部特写</button><button id="clay">灰模</button></div></nav>
+<main><figure><img id="original" alt="Drake 原画" src="SOURCE_PNG"><label id="ref">角色原画</label></figure><section><div id="status">正在打开模型…</div><canvas></canvas><label id="angle"></label></section></main>
+<footer><span>原图取自 Drake.png。模型为本次独立样稿，未绑定绘本动作。</span><a id="download" download="Drake.glb">下载 3D 模型 ↓</a></footer></article>
+<script id="bytes" type="application/octet-stream">GLB_BYTES</script><script>REVIEW_JS</script></html>

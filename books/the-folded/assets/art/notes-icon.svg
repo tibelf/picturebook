@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 84">
+  <rect width="120" height="84" rx="8" fill="#faf2e2" stroke="#7d8a7a" stroke-width="2"/>
+  <!-- Folded letter -->
+  <rect x="20" y="24" width="54" height="38" rx="3" fill="#fffaf0" stroke="#464b68" stroke-width="2"/>
+  <path d="M20 24 L47 45 L74 24" fill="#eedec3" stroke="#464b68" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M28 52 H66" stroke="#9aa0b0" stroke-width="2" stroke-linecap="round"/>
+  <!-- Quill feather -->
+  <path d="M78 58 Q88 26 102 16 Q98 34 84 54 Z" fill="#d97b43" stroke="#2c3048" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M76 62 L98 20" stroke="#2c3048" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
