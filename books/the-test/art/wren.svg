@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="144" viewBox="0 0 88 72">
+<g id="feet" stroke="#865a3b" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M43 54l-3 13-7 2m7-2 7 2m6-15-1 13-6 3m6-3 7 3"/></g>
+<path d="M54 34l19-21-1 7 11-12q0 14-7 27l-16 12Z" fill="#5b4637"/><path d="M63 34l13-12m-12 18 11-9" stroke="#ad8d6b" fill="none"/>
+<g id="farwing"><path d="M44 35Q56 17 70 19l-6 14-12 9Z" fill="#826849"/></g>
+<path d="M23 33q17-12 29-3l14 8q-8 17-23 22-17 4-24-10Z" fill="#b28153"/><path d="M21 36q7 14 20 16l12 1q-14 13-28 5-9-6-7-15Z" fill="#edcf97"/>
+<g id="birdhead"><path d="M13 35q-2-14 10-18 12-6 22 4l6 12-17 10-16 1Z" fill="#9e744e"/><path d="M12 32q8-6 16-6l11 2-12 1-8 5Z" fill="#f1d8a4"/><path d="M15 33L2 38l15 1Z" fill="#584637"/><circle cx="22" cy="32" r="2.9" fill="#1f352e"/><circle cx="21.5" cy="31.4" r=".9" fill="#fff6db"/></g>
+<g id="wing"><path d="M37 34q12-9 23 0l11-2q-3 9-14 16-11 7-20 2-5-8 0-16Z" fill="#7e6147"/><path d="M39 39q12 0 20-3m-19 9q13 0 23-8m-17 12 12-6" stroke="#c6a57c" fill="none" stroke-width="1.6"/></g>
+</svg>

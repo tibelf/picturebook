@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="192" viewBox="0 0 132 96">
+<g id="tail"><path d="M74 73Q49 90 22 75 6 65 1 42l12 6-4-12q15 8 25 21Q47 67 64 58Z" fill="#af4d32"/><path d="M1 42l12 6-4-12q14 8 24 20l-9-2 3 8-11-4 2 7Q6 57 1 42Z" fill="#fff0c9"/><path d="M25 66q21 15 42 1-7 15-25 11Z" fill="#8c452f"/></g>
+<g id="farleg" fill="#6b4734"><path d="M87 66l5 23 8 2-2 3H85l-7-24Z"/></g>
+<path d="M62 81q-4-14 4-28l15-19 21 9-3 19-12 16-13 6Z" fill="#c76236"/><path d="M81 57l19-12-2 17-14 18-7-1Z" fill="#f1cc98"/>
+<g id="nearleg"><path d="M72 69q7 1 9 8l-5 12 8 2-2 3H66l2-12Z" fill="#c6673b"/><path d="M68 86l9-2-1 5 8 2-2 3H66Z" fill="#694534"/></g>
+<g id="head"><path d="M81 34L75 5l18 14 8-16 10 22 8 9 12 5-14 9-18 6-18-9-10-11Z" fill="#d87b40"/><path d="M77 9l6 16 7-6ZM101 8l4 13 4 2Z" fill="#724738"/><path d="M71 34l19 6 10-3 10 3 19-2-11 10-20 6-15-7Z" fill="#fff0cf"/><path d="M126 37l6 2-5 5-3-3Z" fill="#303d32"/><path d="M106 28q3-2 6 0" fill="none" stroke="#754733" stroke-width="1.4"/><circle cx="110" cy="32" r="2" fill="#303d32"/><circle cx="110.4" cy="31.5" r=".6" fill="#fff3d5"/></g>
+<path d="M77 44q11 9 24 7l-4 8q-12 1-24-8Z" fill="#37756b"/><path d="M80 50l-9 14-10 1 12-18Z" fill="#295c55"/><path d="M65 62l8-10" stroke="#9bb9a4"/>
+<g id="paw"><path d="M88 58q4-6 9-1l13 6 7-3q5-1 6 3-1 4-8 6l-8 1-17-5Z" fill="#b75b37"/><path d="M108 63l9-3q5-1 6 3-1 4-8 6l-6 1Z" fill="#704735"/></g>
+</svg>

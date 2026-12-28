@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1000 275">
+<defs>
+ <path id="skyline" d="M0 91 Q33 80 65 62T148 34 Q188 28 215 39 Q248 43 279 29 Q328 1 373 15 Q402 29 444 26 Q478 16 505 23 Q538 30 563 21 Q615 -1 674 16 Q710 31 751 27 Q798 15 842 37 Q867 52 902 46 Q961 45 1000 82V275H0Z"/>
+ <clipPath id="skyclip"><use href="#skyline"/></clipPath>
+ <linearGradient id="evening" x2="0" y2="1"><stop stop-color="#f3bc8e"/><stop offset=".53" stop-color="#f8d69e"/><stop offset="1" stop-color="#ffe5ad"/></linearGradient>
+ <pattern id="cliffmarks" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8l8-8" stroke="#fff2c8" stroke-opacity=".3" stroke-width=".9"/></pattern>
+ <g id="cloud" fill="#fff1c9"><path d="M0 8q16-2 22-7 9-6 20 0 9-2 16 2 14-1 22 4z"/><path d="M-13 13h40m9 0h17" fill="none" stroke="#fff1c9" stroke-width="1.6"/></g>
+ <g id="gull" fill="none" stroke="#775e4e" stroke-width="1.6" stroke-linecap="round"><path d="M0 0q6-2 10 5 3-7 10-8"/></g>
+</defs>
+<use href="#skyline" fill="url(#evening)" stroke="#fcebc1" stroke-width="4"/>
+<g clip-path="url(#skyclip)">
+<circle cx="365" cy="102" r="57" fill="none" stroke="#fbe6af" stroke-width="1"/><circle cx="365" cy="102" r="50" fill="none" stroke="#fff0ba"/><circle cx="365" cy="102" r="43" fill="#fff2c5"/>
+<use href="#cloud" transform="translate(24 105)"/><use href="#cloud" transform="translate(207 69) scale(.77)"/><use href="#cloud" transform="translate(446 48) scale(1.12)"/><use href="#cloud" transform="translate(685 67) scale(.82)"/><use href="#cloud" transform="translate(856 91)"/>
+<use href="#gull" transform="translate(231 94) scale(.6)"/><use href="#gull" transform="translate(254 85) scale(.85)"/><use href="#gull" transform="translate(281 94) scale(.5)"/>
+<path d="M0 136l52-23 43 6 61 33 36 4 64-16 43 4 55-11 39 5 70-19 48 10 37-18 62-37 37-7 46 20 38-12 45-21 27 4 81 53 55-29 32-6 45 26 64-4v194H0Z" fill="#c59879"/>
+<path d="M508 144l104-61 35-7-29 22-23 3-24 21zm188-30 78-49 27-4-18 15-14 2-37 26z" fill="#e3b794"/>
+<path d="M0 115l52-18 49 18 39 31 48 15 34 18H0ZM371 168l52-14 47-21 49 4 65-32 48-13 49 12 65-10 87 7 44 18 75-24 48 2v180H371Z" fill="#8f9281"/>
+<path d="M0 164q148-16 255-2t235-2q160-25 310 11v109H0Z" fill="#8cb6ae"/>
+<path d="M0 170q134-14 276-4t234-1M49 179q123-13 218-4m18 0 95 1m-293 13 88-4m30 0 48-1m26 6 95-1m-355 15 127-4m43-1 46-1" fill="none" stroke="#e5dbb4" stroke-width="2"/>
+<path d="M0 145l52-12 66 6 42 20 50 6 38 19-45 14-55 1-65 26L0 223Z" fill="#436e66"/>
+<path d="M0 145l52-12 66 6 42 20 50 6 38 19-58-10-41-9-56-4-42 2-51 12Z" fill="#899b71"/>
+<path d="M12 166l-5 32m37-38-9 37m37-37-7 23m36-23-8 31m43-26-11 20m46-15-7 17m35-14-5 10" fill="none" stroke="#73948a" stroke-width="3"/>
+<path d="M1000 113l-48 9-43-4-64 15-51-7-72 12-48-4-61 21-50 6-57 19-60 5-30 13 86 2 72-8 73 6 91-10 93 8 169-7Z" fill="#578177"/>
+<path d="M1000 132l-117 14-72-5-77 12-68-1-103 24-39 15 85-12 94-4 48-10 141 2 108-9Z" fill="url(#cliffmarks)"/>
+</g></svg>

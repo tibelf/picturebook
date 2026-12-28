@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="332" viewBox="0 0 143 166">
+<defs><pattern id="towerhatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4l4-4" stroke="#5b6257" stroke-width=".7" opacity=".5"/></pattern></defs>
+<path d="M6 147l26-16 26 1 26-7 33 9 21 25-20 6H9Z" fill="#60796a"/><path d="M6 147l26-16 26 1 26-7 33 9-35 4-20 9-36-1-20 7Z" fill="#acaf7a"/>
+<path d="M47 136l10-97h28l13 96-22 5Z" fill="#ffedc9" stroke="#657163" stroke-width="1.5"/>
+<path d="M54 65l34-1 2 17-38 3ZM49 111l45-4 2 15-48 6Z" fill="#bd6449"/>
+<path d="M72 43h13l13 92-19 4Z" fill="url(#towerhatch)"/>
+<path d="M66 138v-14q5-8 10-1v15ZM65 91v-7q2-4 5-1v8Z" fill="#405d56"/>
+<path d="M48 38h47v6H47zM54 18h35v20H54z" fill="#364f4c"/>
+<path id="lamp" d="M58 21h7v12h-7zm10 0h8v12h-8zm11 0h6v12h-6z" fill="#ffdd87"/>
+<path d="M49 19L70 6l2-5 2 5 19 13Z" fill="#ad5b43"/><path d="M70 6l4 1 19 12H74Z" fill="#814b39"/>
+<path d="M47 39v-9h48v9m-41-9v9m9-9v9m10-9v9m10-9v9m8-9v9" fill="none" stroke="#455e56" stroke-width="1.4"/>
+<path d="M12 135v-22h28v20l-10 3Z" fill="#e6ce9c"/><path d="M8 115l13-14h15l9 12-24 1Z" fill="#99583f"/><path d="M17 119h5v7h-5zm12-2h5v13h-5z" fill="#60756b"/>
+<path d="M109 144q-4-15 0-22m0 13 6-7m-7 3-5-4m15 19 4-12" fill="none" stroke="#334f49" stroke-width="2"/>
+</svg>
